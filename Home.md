@@ -4,14 +4,8 @@ Welcome to the nazimboudeffa.github.io wiki!
 
 An all in one place to everything you face in my little fancy world, over the story I have written on the AMA its self where I don't want you to spend more time reading it
 
-* Programming
-  * Javascript
-    * A long story with [PhaserJS](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/PhaserJS)
-    * Why I moved to JQuery for my projects
-  * Python
-    * [DeepFake](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/DeepFake)
-* System
-  * Administration
-    * [How I Manage my VPS](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/VPS)
-  * Pentesting
-    * [BlackBuntu](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/Pentesting)
+* A long story with [PhaserJS](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/PhaserJS)
+* Why I moved to JQuery for my projects
+* [DeepFake](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/DeepFake)
+* [How I Manage my VPS](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/VPS)
+* [Bug Bounties with BlackBuntu](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/Pentesting)
