@@ -1,6 +1,6 @@
 # DeepFake
 
-I use https://github.com/deepfakes/faceswap
+I use https://github.com/deepfakes/faceswap but I can't do anything at the moment, so I've tryed those lines on my VPS and nothing is working actually
 
 apt install python
 
