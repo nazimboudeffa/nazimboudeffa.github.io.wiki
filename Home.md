@@ -2,6 +2,5 @@ Welcome to the nazimboudeffa.github.io wiki! An all in one solution to everythin
 
 Let's start by something fun
 
-# PhaserJS
-
-# DeepFake
+* PhaserJS
+* [DeepFake](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/DeepFake)
