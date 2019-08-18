@@ -6,7 +6,7 @@ An all in one place to everything you face in my little fancy world, over the st
 
 * Programming
   * Javascript
-    * [PhaserJS](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/PhaserJS)
+    * A long story with [PhaserJS](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/PhaserJS)
     * Why I moved to JQuery for my projects
   * Python
     * [DeepFake](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/DeepFake)
