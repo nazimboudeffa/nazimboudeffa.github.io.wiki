@@ -12,6 +12,6 @@ An all in one place to everything you face in my little fancy world, over the st
     * [DeepFake](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/DeepFake)
 * System
   * Administration
-    * [How I Manage my VPS](https://docs.google.com/document/d/1rOZqV0pNPjrvpMpdCW5WD-HreRLPpBMjYhRGcySE7tc/edit?usp=sharing)
+    * [How I Manage my VPS](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/VPS)
   * Pentesting
     * [BlackBuntu](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/Pentesting)
