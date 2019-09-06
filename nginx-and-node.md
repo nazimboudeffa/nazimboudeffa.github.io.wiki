@@ -2,7 +2,7 @@ After installing ubuntu somewhere, I use the VPS of ovh.com (ubuntu 18.04 french
 
 Connect to your VPS
 
-    root@vps726492:~# root@ipadress
+    root@vps726492:~#ssh root@51.91.156.115
 
 Then install nginx (no need to update on ovh it's all uptodate)
 
