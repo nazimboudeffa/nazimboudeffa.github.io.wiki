@@ -44,3 +44,5 @@ so I have bought a domain name called ethical-hacking-resources.com
                 proxy_pass http://ethical-hacking-resources.com
         }
     }
+
+    root@vps726492:/# sudo ln -s /etc/nginx/sites-available/ethical-hacking-resources /etc/nginx/sites-enabled/ethical-hacking-resources
