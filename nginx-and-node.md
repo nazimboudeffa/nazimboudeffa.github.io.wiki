@@ -59,3 +59,5 @@ to run the app
 then install pm2
     
      #sudo npm install pm2 -g
+
+now you just need to run pm2 start app.js and your done
