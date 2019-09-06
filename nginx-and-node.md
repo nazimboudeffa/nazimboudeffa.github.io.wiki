@@ -24,8 +24,6 @@ Install the correspondant node packages here it's expressjs (should look at the 
 
 [Nodejs also works ;)](https://ibb.co/kyQbdTN)
 
-then I have just cloned an app in the folder you just have seen otherwise it will be in the same name as the creator to be clean in work
-
 Now we just need to make the right redirrections with a domain name to localhost:3000
 
 so I have bought a domain name called ethical-hacking-resources.com
@@ -75,3 +73,5 @@ now you just need to run
     #pm2 start app.js 
 
 and your done [YEY](https://ibb.co/QK6bZCt)
+
+what you see is that I have just cloned an app in the folder you just have seen otherwise it will be in the same name as the creator to be clean in work
