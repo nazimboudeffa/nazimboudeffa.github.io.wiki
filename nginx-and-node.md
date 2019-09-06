@@ -60,4 +60,4 @@ then install pm2
     
      #sudo npm install pm2 -g
 
-now you just need to run pm2 start app.js and your done
+now you just need to run pm2 start app.js and your done [YEY](https://ibb.co/QK6bZCt)
