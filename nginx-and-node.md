@@ -50,3 +50,10 @@ so I have bought a domain name called ethical-hacking-resources.com
     root@vps726492:/# sudo nginx -t
 
 Will say everything is okey
+
+at this time if you do sudo service nginx reload the domaine name will point to a 500 error
+so we need 
+
+to run the app
+
+then install pm2
