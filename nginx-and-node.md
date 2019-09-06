@@ -52,12 +52,20 @@ so I have bought a domain name called ethical-hacking-resources.com
 Will say everything is okey
 
 at this time if you do sudo service nginx reload the domaine name will point to a 500 error
-so we need 
+so we need to run the app
 
-to run the app
+    #sudo service nginx reload
 
-then install pm2
+so going to the folder and
+
+    #node app.js
+
+now the app must be run with forever or pm2 so we choose pm2
     
      #sudo npm install pm2 -g
 
-now you just need to run pm2 start app.js and your done [YEY](https://ibb.co/QK6bZCt)
+now you just need to run 
+
+    #pm2 start app.js 
+
+and your done [YEY](https://ibb.co/QK6bZCt)
