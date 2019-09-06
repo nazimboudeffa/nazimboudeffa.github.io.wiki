@@ -29,3 +29,18 @@ Now we just need to make the right redirrections with a domain name to localhost
 so I have bought a domain name called ethical-hacking-resources.com
 
     root@vps726492:/# sudo vim /etc/nginx/sites-available/ethical-hacking-resources
+
+    upstream ethical-hacking-resources {
+        server localhost:3000;
+    }
+
+    server {
+
+            listen 80;
+            listen [::]:80;
+            server_name ethical-hacking-resources.com;
+
+        location / {
+                proxy_pass http://ethical-hacking-resources.com
+        }
+    }
