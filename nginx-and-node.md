@@ -18,4 +18,4 @@ Install nodejs and npm
     
     root@vps726492:~# sudo apt install npm 
 
-Next steps is to create an application in the right folder like [this](https://ibb.co/wB9ynRc)
+Next steps is to [create an application](https://ibb.co/wB9ynRc)
