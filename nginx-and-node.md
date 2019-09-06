@@ -10,10 +10,12 @@ Then install nginx (no need to update on ovh it's all uptodate)
 
 You can connect to your site via its IP adress
 
-![It works too](https://i.ibb.co/3RC4vdp/W8-SPVHJCsb.png)
+Check if it works [It works too](https://ibb.co/bbKQFms)
 
 Install nodejs and npm
 
     root@vps726492:~# sudo apt install nodejs 
     
     root@vps726492:~# sudo apt install npm 
+
+Next steps is to create an application in the right folder like [this](https://ibb.co/wB9ynRc)
