@@ -60,7 +60,7 @@ so we need to run the app
 
     #sudo service nginx reload
 
-so going to the folder and
+so going to the folder where the app is located and
 
     #node app.js
 
