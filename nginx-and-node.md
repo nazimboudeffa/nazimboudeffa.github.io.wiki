@@ -19,3 +19,5 @@ Install nodejs and npm
     root@vps726492:~# sudo apt install npm 
 
 Next steps is to [create an application](https://ibb.co/wB9ynRc)
+
+Install the correspondant node packages here it's expressjs (should look at the correspondant wiki page)
