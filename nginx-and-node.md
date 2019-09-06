@@ -21,3 +21,5 @@ Install nodejs and npm
 Next steps is to [create an application](https://ibb.co/wB9ynRc)
 
 Install the correspondant node packages here it's expressjs (should look at the correspondant wiki page)
+
+[Nodejs also works ;)](https://ibb.co/kyQbdTN)
