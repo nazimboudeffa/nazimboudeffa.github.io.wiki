@@ -30,7 +30,7 @@ so I have bought a domain name called ethical-hacking-resources.com
 
     root@vps726492:/# sudo vim /etc/nginx/sites-available/ethical-hacking-resources
 
-    upstream ethical-hacking-resources {
+    upstream ethical-hacking-resources.com {
         server localhost:3000;
     }
 
