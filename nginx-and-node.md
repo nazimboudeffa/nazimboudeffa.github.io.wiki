@@ -41,8 +41,12 @@ so I have bought a domain name called ethical-hacking-resources.com
             server_name ethical-hacking-resources.com;
 
         location / {
-                proxy_pass http://ethical-hacking-resources.com
+                proxy_pass http://ethical-hacking-resources.com;
         }
     }
 
     root@vps726492:/# sudo ln -s /etc/nginx/sites-available/ethical-hacking-resources /etc/nginx/sites-enabled/ethical-hacking-resources
+
+    root@vps726492:/# sudo nginx -t
+
+Will say everything is okey
