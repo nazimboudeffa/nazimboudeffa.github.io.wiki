@@ -57,3 +57,5 @@ so we need
 to run the app
 
 then install pm2
+    
+     #sudo npm install pm2 -g
