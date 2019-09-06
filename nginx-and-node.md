@@ -25,3 +25,7 @@ Install the correspondant node packages here it's expressjs (should look at the 
 [Nodejs also works ;)](https://ibb.co/kyQbdTN)
 
 Now we just need to make the right redirrections with a domain name to localhost:3000
+
+so I have bought a domain name called ethical-hacking-resources.com
+
+    root@vps726492:/# sudo vim /etc/nginx/sites-available/ethical-hacking-resources
