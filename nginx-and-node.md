@@ -10,4 +10,4 @@ Then install nginx (no need to update on ovh it's all uptodate)
 
 You can connect to your site via its IP adress
 
-[It works too](https://i.ibb.co/3RC4vdp/W8-SPVHJCsb.png)
+![It works too](https://i.ibb.co/3RC4vdp/W8-SPVHJCsb.png)
