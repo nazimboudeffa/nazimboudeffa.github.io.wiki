@@ -11,4 +11,4 @@ An all in one place to everything you face in my little fancy world, over the st
   * Installing zsh with ohmyzsh
   * Installing nginx and node alone without apache (apache is in another server)
   * Working with vim in ubuntu
-* [Bug Bounties with BlackBuntu](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/Pentesting)
+* [Bug Bounties with Detective Linux](https://github.com/nazimboudeffa/nazimboudeffa.github.io/wiki/Pentesting)
