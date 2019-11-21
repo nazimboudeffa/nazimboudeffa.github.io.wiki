@@ -15,3 +15,5 @@ Then I had to change the virtualhost entry to point to my GitHub folder and the 
     ##CustomLog "logs/dummy-host2.example.com-access.log" common
 </VirtualHost>
 ```
+
+I wonder to use HHVM + NginX but it's another story
