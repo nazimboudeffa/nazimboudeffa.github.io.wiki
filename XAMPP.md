@@ -16,4 +16,4 @@ Then I had to change the virtualhost entry to point to my GitHub folder and the 
 </VirtualHost>
 ```
 
-I wonder to use HHVM + NginX but it's another story
+I wonder to use HHVM + NginX particulary with Hashtag and Dico2Rue but it's another story
