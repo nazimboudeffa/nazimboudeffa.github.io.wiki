@@ -16,4 +16,8 @@ Then I had to change the virtualhost entry to point to my GitHub folder and the 
 </VirtualHost>
 ```
 
+Don't miss to add the servername entry in the hosts file under c:/windows/system32/drivers/hosts
+
+Then just open your browser and type http://servername
+
 I wonder to use HHVM + NginX particulary with Hashtag and Dico2Rue but it's another story
