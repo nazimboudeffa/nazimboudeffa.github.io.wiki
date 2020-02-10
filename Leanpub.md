@@ -1,4 +1,4 @@
-Since leanpub has stopped the free plan for free books, I have started to use a [local version](https://github.com/hayd/leanpub) that builds a pdf, so I can add it to my Leanpub account to keep the make own price
+Since leanpub has stopped the free plan for free books, I have started to use a [local version](https://github.com/hayd/leanpub) that builds a pdf, so I can add it to my Leanpub account to keep the _make your own price_
 
 1. You need to install Python
 1. Then pip install the soft as it is said on the repo and add pandoc to your path variable
