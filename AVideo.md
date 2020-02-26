@@ -1,0 +1,1 @@
+Avideo doesn't like accents like é è ... or it will display an error on the vidéo
