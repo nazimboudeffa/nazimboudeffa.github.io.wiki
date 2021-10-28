@@ -5,5 +5,7 @@ After installation try
 ```
 GRANT ALL PRIVILEGES ON *.* TO 'phpmyadmin'@'localhost';
 FLUSH PRIVILEGES;
-QUIT;
+QUIT
 ```
+
+Now phpmyadmin user has an access to create a database
