@@ -18,6 +18,4 @@
 </VirtualHost>
 ```
 
-```
-sudo a2enmod proxy_http
-```
+`sudo service apache2 restart`
