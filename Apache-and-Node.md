@@ -1,3 +1,5 @@
+`sudo a2enmod proxy proxy_http`
+
 ```
 <VirtualHost *:80>
         ServerName gfngames.tk
