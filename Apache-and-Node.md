@@ -2,8 +2,8 @@
 
 ```
 <VirtualHost *:80>
-        ServerName gfngames.tk
-        ServerAlias www.gfngames.tk
+        ServerName gfngames.com
+        ServerAlias www.gfngames.com
 
         ProxyRequests On
         <Location />
