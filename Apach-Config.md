@@ -37,3 +37,5 @@
         #Include conf-available/serve-cgi-bin.conf
 </VirtualHost>
 ````
+
+Install Certbot and launch it
