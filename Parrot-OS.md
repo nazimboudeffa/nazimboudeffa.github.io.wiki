@@ -11,7 +11,7 @@ sudo apt purge samba-commons
 
 sudo apt purge samba-libs
 
-sudo apt purge lbldb2
+sudo apt purge libldb2
 
 sudo apt install smbclient
 ```
